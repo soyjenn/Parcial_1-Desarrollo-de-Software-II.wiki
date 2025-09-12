@@ -1,7 +1,7 @@
 |Requerimiento|ID|Descripción|
 |-|-|-|
-|RF1|Registro de usuarios|El sistema debe permitir a los ciudadanos crear una cuenta personal proporcionando información básica (nombre, identificación, correo electrónico, contraseña segura) y validando su correo electrónico.|
-|RF2|Radicación de solicitudes| El sistema debe ofrecer un formulario digital para que los usuarios puedan crear y enviar (radicar) nuevas solicitudes de trámites, seleccionando el tipo de trámite y adjuntando los documentos escaneados requeridos.|
-|RF3|Consulta de estado| El sistema debe proporcionar a los usuarios autenticados un dashboard o sección donde puedan visualizar el historial de sus solicitudes y el estado actual de cada una.|
-|RF4|Gestión de documentos.|El sistema debe permitir a los usuarios cargar, visualizar y descargar documentos digitales (en formatos como PDF, JPG) asociados a sus trámites.|
-|RF5|Notificaciones| El sistema debe enviar notificaciones automáticas por correo electrónico al usuario cuando su solicitud cambie de estado o se requiera información adicional.|
+|RF1|Registro de usuarios| La plataforma debe permitir que las personas creen su propia cuenta usando su cédula, correo y una contraseña.|
+|RF2|Radicación de solicitudes| Los usuarios deben poder llenar formularios digitales para iniciar sus trámites sin usar papel.|
+|RF3|Consulta de estado|El sistema debe permitir cargar fotos o escaneos de los documentos necesarios para cada trámite.|
+|RF4|Gestión de documentos.|Los usuarios deben poder entrar a su cuenta y ver en qué paso está su trámite.|
+|RF5|Notificaciones| El sistema debe enviar correos electrónicos o mensajes para avisar cuando el estado de un trámite cambia.|
