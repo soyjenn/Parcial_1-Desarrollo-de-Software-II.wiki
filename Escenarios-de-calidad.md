@@ -1,10 +1,15 @@
 Escenario 1: Atributo de Escalabilidad y Rendimiento
 
 **Fuente de Estímulo:** Llega el primer día de pago de impuestos.
+
 **Estímulo:** 4000 usuarios concurrentes intentan acceder a la plataforma a la misma hora.
+
 **Artefacto:** El servidor de aplicaciones y la base de datos.
+
 **Entorno:** Modo de operación normal bajo carga máxima.
+
 **Respuesta:** La página se siente tan rápida como un día normal. No se traba ni se cae. Por detrás, el sistema automáticamente activa servidores
+
 **Medida de Respuesta:** La página responde en menos de 2 segundos
 
 Escenario 2:Atributo de Disponibilidad
