@@ -12,7 +12,7 @@
 
 **Medida de Respuesta:** La página responde en menos de 2 segundos
 
-**Escenario 2:**Atributo de Disponibilidad
+**Escenario 2:** Atributo de Disponibilidad
 
 **Fuente de Estímulo:** Un administrador del sistema.
 
